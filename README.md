@@ -18,6 +18,7 @@ ausgeliefert.
 | `GP-01`                           | `PCM_yvolodym:GP-01`                                       | –  | Ai-Thinker BDS/GPS/GLONASS-GNSS-Modul, [Datenblatt](https://www.farnell.com/datasheets/3966758.pdf) |
 | `Joystick_Analog`                 | `PCM_yvolodym:Joystick_Analog`                             | –  | Generischer analoger Joystick |
 | `Joystick_PS5`                    | `PCM_yvolodym:Joystick_PS5`                                | ✅ | Alps [RKJXV122400R](https://tech.alpsalpine.com/e/products/detail/RKJXV122400R/) (PS5-Style) |
+| `MHF4`                            | `PCM_yvolodym:MHF4`                                        | –  | I-PEX MHF4/MHF4L-kompatibler SMD-HF-Koaxialsteckverbinder (U.FL-Typ) |
 | `MODULE-SEEEDUINO-XIAO-ESP32C3`   | `PCM_yvolodym:MODULE-SEEEDUINO-XIAO-ESP32C3`               | –  | Seeed Studio XIAO ESP32-C3 Board |
 | `NCR18650B`                       | `PCM_yvolodym:NCR18650B`                                   | –  | Panasonic 18650-Zellenhalter-Layout |
 | `Switch_Small`                    | `PCM_yvolodym:Switch_Small`                                | –  | Kleiner Taster |
