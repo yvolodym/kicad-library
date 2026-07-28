@@ -23,6 +23,15 @@
     },
     "versions": [
         {
+            "version": "3.0.7",
+            "status": "stable",
+            "kicad_version": "9.0.0",
+            "download_sha256": "f0c21d6ed9089d397308b537d412ab1949a4cf7395d9036dd5e879103add96c9",
+            "download_size": 3636925,
+            "download_url": "https://github.com/yvolodym/kicad-library/releases/download/v3.0.7/yvolodym-kicad-addon.zip",
+            "install_size": 20133714
+        },
+        {
             "version": "3.0.6",
             "status": "stable",
             "kicad_version": "9.0.0",
