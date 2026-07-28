@@ -16,6 +16,7 @@ ausgeliefert.
 | `CH340B`                          | _stock_ `Package_SO:JEITA_SOIC-16_3.9x9.9mm_P1.27mm`       | ✅ | USB-zu-Seriell-Wandler |
 | `ESP32-WROVER-IB`                 | `PCM_yvolodym:ESP32-WROVER-IB`                             | ✅ | Espressif WiFi/BT-Modul (STEP der gehäuseidentischen WROVER-E) |
 | `GP-01`                           | `PCM_yvolodym:GP-01`                                       | –  | Ai-Thinker BDS/GPS/GLONASS-GNSS-Modul, [Datenblatt](https://www.farnell.com/datasheets/3966758.pdf) |
+| `GP-02`                           | `PCM_yvolodym:GP-02`                                       | –  | Ai-Thinker BDS/GPS/GLONASS-GNSS-Modul (kompakter als GP-01), [Datenblatt](https://www.mouser.com/datasheet/2/975/645d0e01a70e6134gp_02_specification-3193699.pdf) |
 | `Joystick_Analog`                 | `PCM_yvolodym:Joystick_Analog`                             | –  | Generischer analoger Joystick |
 | `Joystick_PS5`                    | `PCM_yvolodym:Joystick_PS5`                                | ✅ | Alps [RKJXV122400R](https://tech.alpsalpine.com/e/products/detail/RKJXV122400R/) (PS5-Style) |
 | `MHF4`                            | `PCM_yvolodym:MHF4`                                        | –  | I-PEX MHF4/MHF4L-kompatibler SMD-HF-Koaxialsteckverbinder (U.FL-Typ) |
