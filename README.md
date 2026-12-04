@@ -23,9 +23,11 @@ ausgeliefert.
 | `MODULE-SEEEDUINO-XIAO-ESP32C3`   | `PCM_yvolodym:MODULE-SEEEDUINO-XIAO-ESP32C3`               | –  | Seeed Studio XIAO ESP32-C3 Board |
 | `NCR18650B`                       | `PCM_yvolodym:NCR18650B`                                   | –  | Panasonic 18650-Zellenhalter-Layout |
 | `Switch_Small`                    | `PCM_yvolodym:Switch_Small`                                | –  | Kleiner Taster |
+| `TPS63021`                        | `PCM_yvolodym:TPS63021`                                    | ✅ | TI Buck-Boost-Wandler, 3,3 V fest, VSON-14 3×4 mm (DSJ), [Datenblatt](https://www.ti.com/lit/ds/symlink/tps63021.pdf) |
 
 > Die 3D-Spalte markiert Footprints mit hinterlegtem 3D-Modell. `8205A` und `CH340B`
-> nutzen KiCad-Stock-Footprints und beziehen ihr Modell aus der Standard-Bibliothek;
+> nutzen KiCad-Stock-Footprints und beziehen ihr Modell aus der Standard-Bibliothek,
+> ebenso der eigene `TPS63021`-Footprint (Stock-STEP `DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm`);
 > `ESP32-WROVER-IB` und `Joystick_PS5` bringen eigene STEP-Dateien mit.
 
 ## Installation

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A personal KiCad library distributed as a KiCad Package Manager (PCM) addon. It bundles symbols and footprints for parts the author needed but did not find in stock KiCad libraries. Targets KiCad 9.0.0+. The `3dmodels/yvolodym.3dshapes/` directory holds STEP models for the footprints that have one (currently `ESP32-WROVER-IB` and `Joystick_PS5`); the remaining footprints reference no 3D model.
+A personal KiCad library distributed as a KiCad Package Manager (PCM) addon. It bundles symbols and footprints for parts the author needed but did not find in stock KiCad libraries. Targets KiCad 9.0.0+. The `3dmodels/yvolodym.3dshapes/` directory holds STEP models for the footprints that have one (currently `ESP32-WROVER-IB` and `Joystick_PS5`); `TPS63021` references a stock KiCad model via `${KICAD9_3DMODEL_DIR}`; the remaining footprints reference no 3D model.
 
 ## Documentation languages
 
