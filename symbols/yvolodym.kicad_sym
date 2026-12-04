@@ -3862,7 +3862,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 0 15.24 0)
+			(at 0 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3870,7 +3870,7 @@
 			)
 		)
 		(property "Value" "TPS63021"
-			(at 0 -15.24 0)
+			(at 0 -20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3924,18 +3924,19 @@
 		)
 		(symbol "TPS63021_1_1"
 			(rectangle
-				(start -10.16 10.16)
-				(end 10.16 -10.16)
+				(start -7.62 15.24)
+				(end 7.62 -15.24)
 				(stroke
-					(width 0.254)
-					(type default)
+					(width 0)
+					(type solid)
 				)
 				(fill
-					(type background)
+					(type color)
+					(color 255 255 194 1)
 				)
 			)
 			(pin power_in line
-				(at -12.7 5.08 0)
+				(at -10.16 10.16 0)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -3953,7 +3954,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 5.08 0)
+				(at -10.16 10.16 0)
 				(length 2.54)
 				(hide yes)
 				(name "VIN"
@@ -3972,7 +3973,7 @@
 				)
 			)
 			(pin power_in line
-				(at -12.7 2.54 0)
+				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "VINA"
 					(effects
@@ -3990,7 +3991,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -2.54 0)
+				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "EN"
 					(effects
@@ -4008,7 +4009,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -5.08 0)
+				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "PS/SYNC"
 					(effects
@@ -4026,7 +4027,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 12.7 270)
+				(at -2.54 17.78 270)
 				(length 2.54)
 				(name "L1"
 					(effects
@@ -4044,7 +4045,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 12.7 270)
+				(at -2.54 17.78 270)
 				(length 2.54)
 				(hide yes)
 				(name "L1"
@@ -4063,7 +4064,7 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 12.7 270)
+				(at 2.54 17.78 270)
 				(length 2.54)
 				(name "L2"
 					(effects
@@ -4081,7 +4082,7 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 12.7 270)
+				(at 2.54 17.78 270)
 				(length 2.54)
 				(hide yes)
 				(name "L2"
@@ -4100,7 +4101,7 @@
 				)
 			)
 			(pin power_out line
-				(at 12.7 5.08 180)
+				(at 10.16 10.16 180)
 				(length 2.54)
 				(name "VOUT"
 					(effects
@@ -4118,7 +4119,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 5.08 180)
+				(at 10.16 10.16 180)
 				(length 2.54)
 				(hide yes)
 				(name "VOUT"
@@ -4137,7 +4138,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 0 180)
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "FB"
 					(effects
@@ -4155,7 +4156,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 12.7 -5.08 180)
+				(at 10.16 -10.16 180)
 				(length 2.54)
 				(name "PG"
 					(effects
@@ -4173,7 +4174,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -12.7 90)
+				(at -2.54 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4191,7 +4192,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -12.7 90)
+				(at 2.54 -17.78 90)
 				(length 2.54)
 				(name "PGND"
 					(effects
